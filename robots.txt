@@ -1,0 +1,23 @@
+# DHMWORKS robots.txt
+User-agent: *
+Allow: /
+
+# AI search and assistant crawlers (allowed)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://www.dhmworks.com/sitemap.xml
