@@ -581,7 +581,7 @@ footer{background:linear-gradient(160deg,#0B1711 0%,#0E2A1B 100%);color:#FFFFFF;
 .cbox .actions{justify-content:flex-start;margin-top:auto;padding-top:16px}
 .contact .mail{margin-top:40px;font-size:clamp(20px,2.6vw,30px)}
 @media(max-width:900px){.ms,.cc{grid-template-columns:minmax(0,1fr)}.ms{gap:20px}}
-#flow .dots circle{fill:rgba(255,255,255,.3)}
+#flow .mapdots circle{fill:rgba(255,255,255,.3)}
 #flow .pl{stroke:rgba(255,255,255,.6);stroke-width:1}
 .finale{background:radial-gradient(ellipse at center,rgba(8,64,32,.6),transparent 70%)}
 #flow .ab{fill:none;stroke:rgba(255,255,255,.5);stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s cubic-bezier(.6,0,.2,1)}
@@ -993,7 +993,7 @@ body.iqlock{overflow:hidden}
 </section>
 
 <section class="plate" id="p-vision-photo" aria-label="Vision">
-  <img src="img/hero.jpg?v=20261224i" width="1600" height="900" alt="콘크리트 블록 위에 놓인 화장품 병과 냄비, 리넨 천 정물 사진 / Still life of cosmetic bottles, a saucepan and linen on concrete blocks" loading="lazy">
+  <img src="img/hero.jpg?v=20261224j" width="1600" height="900" alt="콘크리트 블록 위에 놓인 화장품 병과 냄비, 리넨 천 정물 사진 / Still life of cosmetic bottles, a saucepan and linen on concrete blocks" loading="lazy">
   <div class="txt">
     <p class="cap">Our Vision</p>
     <h2><span class="en">From proven connections to growth we share.</span><span class="ko">성과로 검증된 연결에서,<br>함께 성장하는 구조로.</span></h2>
@@ -1091,7 +1091,7 @@ body.iqlock{overflow:hidden}
   <span class="fmark" aria-label="DHMWORKS"><svg class="lg w" viewBox="40 40 822 70" aria-hidden="true"><use href="#dhm-logo"/></svg><span class="tlg w" aria-hidden="true"><b>DHM</b><i></i><em>WORKS</em></span></span>
   <p class="ftag"><span class="en">Beyond connection. We build growth that lasts.</span><span class="ko">연결을 넘어, 함께 성장하는 구조를 만듭니다.</span></p>
     <div class="legal">
-    <span>© 2026 DHMWORKS · <small class="ver">v2026.12.24-i</small></span>
+    <span>© 2026 DHMWORKS · <small class="ver">v2026.12.24-j</small></span>
     <span>contact.dhmworks@gmail.com</span>
     <a href="#hd"><span class="en">Back to top</span><span class="ko">맨 위로</span></a>
   </div>
@@ -1128,7 +1128,7 @@ const tiles=[
   ["Content Support",T("Content support","콘텐츠 지원"),T("We provide product information, samples and brand guidelines, and design the content plan together.","제품 정보와 샘플, 브랜드 가이드를 제공하고 콘텐츠 기획을 함께 설계합니다.")],
   ["Sustainable Income",T("Sustainable income","지속 가능한 수익"),T("Building on campaign results, we connect the next brands and campaigns in succession.","캠페인 성과를 바탕으로 다음 브랜드와 캠페인을 연속적으로 연결합니다.")]
 ];
-(document.getElementById('grid')||{}).innerHTML=tiles.map((t,i)=>`<div class="tile"><div class="art"><img src="img/${['t-shelf','t-phone','t-content','t-global'][i]}.jpg?v=20261224i" alt="${['선반 위 제품 정물 / Products on a shelf','휴대폰으로 보는 콘텐츠 / Content on a phone','콘텐츠 제작 정물 / Content still life','해외 이동을 상징하는 정물 / Still life suggesting travel abroad'][i]}" loading="lazy"></div><h3 class="cap">${t[0]}</h3><p class="k">${t[1]}</p><p>${t[2]}</p></div>`).join('');
+(document.getElementById('grid')||{}).innerHTML=tiles.map((t,i)=>`<div class="tile"><div class="art"><img src="img/${['t-shelf','t-phone','t-content','t-global'][i]}.jpg?v=20261224j" alt="${['선반 위 제품 정물 / Products on a shelf','휴대폰으로 보는 콘텐츠 / Content on a phone','콘텐츠 제작 정물 / Content still life','해외 이동을 상징하는 정물 / Still life suggesting travel abroad'][i]}" loading="lazy"></div><h3 class="cap">${t[0]}</h3><p class="k">${t[1]}</p><p>${t[2]}</p></div>`).join('');
 
 /* performance */
 const stats=[
@@ -1167,7 +1167,7 @@ const cases=[
    a:T("Expanded sales of the fragrance products through social media.","소셜 미디어를 통해 향수 제품의 판매를 확대했습니다."),
    r:T("A luxury brand reaching customers through social content.","럭셔리 브랜드가 소셜 콘텐츠로 고객과 만나는 경로를 열었습니다."),k:[]}
 ];
-(document.getElementById('cases')||{}).innerHTML=cases.map((c,i)=>`<article class="case rev"><div class="pic"><img src="img/${['c-capsule','c-can','c-perfume'][i]}.jpg?v=20261224i" alt="${['영양제 캡슐 정물 / Supplement capsules','음료 캔 정물 / Beverage cans','향수병 정물 / Perfume bottle'][i]}" loading="lazy"></div><div><div class="meta cap"><span>${c.f}</span>${c.y?`<span>${c.y}</span>`:''}</div><h3>${c.n}</h3><dl><dt>${T('Challenge','과제')}</dt><dd>${c.p}</dd><dt>${T('Approach','방법')}</dt><dd>${c.a}</dd><dt>${T('Result','결과')}</dt><dd>${c.r}</dd></dl>${c.k.length?`<div class="kpis">${c.k.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
+(document.getElementById('cases')||{}).innerHTML=cases.map((c,i)=>`<article class="case rev"><div class="pic"><img src="img/${['c-capsule','c-can','c-perfume'][i]}.jpg?v=20261224j" alt="${['영양제 캡슐 정물 / Supplement capsules','음료 캔 정물 / Beverage cans','향수병 정물 / Perfume bottle'][i]}" loading="lazy"></div><div><div class="meta cap"><span>${c.f}</span>${c.y?`<span>${c.y}</span>`:''}</div><h3>${c.n}</h3><dl><dt>${T('Challenge','과제')}</dt><dd>${c.p}</dd><dt>${T('Approach','방법')}</dt><dd>${c.a}</dd><dt>${T('Result','결과')}</dt><dd>${c.r}</dd></dl>${c.k.length?`<div class="kpis">${c.k.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
 const more=[
   [T("Korea Liz Pharma","한국리즈파마"),T("Established online sales channels for healthcare products and sold them.","헬스케어 제품의 온라인 판매 채널을 구축하고 판매했습니다."),"2025–2026"],
   [T("Ritzy Seoul","릿지서울"),T("Sold women's innerwear to customers in their 30s and 40s.","30–40대 고객을 대상으로 여성 이너웨어를 판매했습니다."),"Innerwear"],
@@ -1259,6 +1259,10 @@ const pbars=[...prog.children];
 const MASK='125,46,8,369,4AAABAP/9hAAAAAOL3AP/wAAwAH////+AAcAH5fwP///wDQAAAAAAA////////54B7////////9n////3g8AAPP////////gP///4MA4AAfP//////iQAOD//wcAAAIU//////8DgAAA//4fAAAp///////8CAAAC//9/gAAH///////4AAAAA////AAA////////wAAAAB///zAAA+8e/////AAAAAD///QAAPK5M////4AAAAAH//8AAAcAP5///6hAAAAAP//gAAAXgD////5EAAAAAP//AAAB/AH////xgAAAAAH/8AAAD///////wAAAAAAP+QAAAP//ff///AAAAAAAHwQAAA///+h///AAAAAAAHgAAAB//+/h+/gAAAAAAAHAgAAD//8+B49AAAAAAAAOQYAAH//94DB8IAAAAAAABgAAAP//+AGA4YAAAAAAAAgAAAf///AEAQAAAAAAAAAlwAAf//+AEAAAAAAAAAAAfwAAA//4AAMMAAAAAAAAAf4AAAf/gAANwAAAAAAAAB/4AAA/+AAAZogAAAAAAAH/8AAB/4AAAQA8gAAAAAAP/+AAB/wAAAcAcAAAAAAAP/+AAD/gAAAAgEAAAAAAAf/8AAH/kAAAAMAAAAAAAAf/wAAP+YAAAB5AAAAAAAAf/gAAf4gAAAH+AAAAAAAAf/AAA/zAAAB/+AAAAAAAA/8AAB/iAAAD/+AAAAAAAB/gAAB+AAAAH/+AAAAAAAD/AAAD4AAAAP/8AAAAAAAH8AAADgAAAAOPwAAAAAAAPwAAAAAAAAAAHgAAAAAAA/AAAAAAAAAAAAAIAAAAAB4AAAAAAAAAAAEAgAAAAADgAAAAAAAAAAAACAAAAAAHAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAA='.split(',');
 const MC=+MASK[0],MR=+MASK[1],MS=+MASK[2],MH=+MASK[3],MB=atob(MASK[4]);
 const bit=i=>(MB.charCodeAt(i>>3)>>(7-(i&7)))&1;
+/* finer land mask for phones (the phone view zooms in ~2.7x, so the coarse mask looked broken) */
+const MASK2='250,92,4,369,+gAAAAAAABwAAH//oAAAAAAAAAAAAADgAAAAAAD///8AAAAAAAAcAYX/////AAAAAAAAAAAAP+sbn9AAP//////////////////////////5/////////////////+AAAAA+AAAIe//////////AYAAP/8AoH/44FfwBP///////AAHnoAigAAAAAAAAAAAf/////////////////////4AEDQAAQAAAAAAAAAAAAX////////////////////+AwHgAAAAAAAAAAAAAAAIP///////////////8DwAAP5/3///////////////+AAf///////9wPgA/AAAAAD+P/////////////////8AP///////+BAFAD8AAAAA/4///////////////8n4AA////////gAeAAHgAAAAD/wH//////////////BAAAF/YH////+AB8AACAAAA4GcP/////////////gAYAAAAcAD////8AH/gAAAAABgF8/////////////4AHwAAABAAB////0AP/AAAAAADASD/////////////AAeAAAAgAAN////+B/+AAAAADmBX/////////////9ABwAAAQAAAn/////P/8AAAAAG8////////////////AGAAAAAAAAf////8//8AAAAAB3///////////////6AAAAAAAAAA////////QAAAAAB////////////////IAAAAAAAAABf/////8gAAAAAA////////////////8AAAAAAAAAAA//////8PAAAAAB////7/P/////////kAAAAAAAAAAH//////wAAAAAAD/v/mfw/////////8AAAAAAAAAAAf/////+wAAAAAAP7P+A/P/////////hwAAAAAAAAAB//////kAAAAAAf4GPwA8f////////wGAAAAAAAAAAP/////8AAAAAAB/AO/3n4f///////+AgAAAAAAAAAAf/////AAAAAAAH4EBn//j///////0gCAAAAAAAAAAB/////4AAAAAAAfAAAf/+P//////+DAIAAAAAAAAAAH////+gAAAAAAA4XAIX/8///////+ODgAAAAAAAAAAP////8AAAAAAAAP+AQD/////////wZ8AAAAAAAAAAAf////wAAAAAAAP/wAAP/////////AMAAAAAAAAAAAAf///8AAAAAAAD//4YB/////////+AAAAAAAAAAAAAA////gAAAAAAAP//5///////////4AAAAAAAAAAAAAC///8AAAAAAAA////+/8////////wAAAAAAAAAAAAAF/+YQAAAAAAAH//////7///////+AAAAAAAAAAAAAAD/gBgAAAAAAB/////z/z///////wAAAAAAAAAAAAAAn+ACgAAAAAAH/////n/kZ//////AAAAAAAAAAAAAABP4AIAAAAAAA/////+f/4D/////yAAAAAAAAAAAAAACfgAAAAAAAAH/////8//wH//f/8AAAAAAAAAAAAAAAB+ALAAAAAAAf/////7//AH/h/8AAAAAAAAAAAAAAAAD4ODAAAAAAA//////n/4Af8D/MAAAAAAAAAAAAAAAAPwwAwAAAAAD//////P/AA/gP+AMAAAAAAAAAAAAAAAP/AQIAAAAAf/////8fwAD8A/8AwAAAAAAAAAAAAAAAP4AAAAAAAB//////58AAPAAfwCAAAAAAAAAAAAAAAAD+AAAAAAAH///////AAAeAB/gCAAAAAAAAAAAAAAAAD4AAgAAAAf//////gAABwAE+AMAAAAAAAAAAAAAAAADgAAAAAAAf/////+cAADAARwAwAAAAAAAAAAAAAAAAGB4AAAAAA///////wAAOABCAAAAAAAAAAAAAAAAAAANP/gAAAAD//////+AAAIACAAOAAAAAAAAAAAAAAAAAK//AAAAAH//////4AAAwAMAJQAAAAAAAAAAAAAAAAAH/+AAAAAOQf////AAAAAGYBwAAAAAAAAAAAAAAAAAAf//AAAAAAAP///8AAAAANgMAAAAAAAAAAAAAAAAAAB//+AAAAAAA////gAAAAAaD4AAAAAAAAAAAAAAAAAAP//8AAAAAAD///4AAAAAAw/uQAAAAAAAAAAAAAAAAB///wAAAAAAf///AAAAAADh8JIAAAAAAAAAAAAAAAQH//+gAAAAAB///4AAAAAAHnyATAAAAAAAAAAAAAAAAf//9wAAAAAD///gAAAAAAMDEl/gAAAAAAAAAAAAAAB////8AAAAAH//+AAAAAAAQAAA/AAAAAAAAAAAAAAAH////4AAAAAf//wAAAAAAAwAAB+AAAAAAAAAAAAAAAf////4AAAAA///AAAAAAAAcAgHoAAAAAAAAAAAAAAA/////gAAAAD//8AAAAAAAAAEAAQAAAAAAAAAAAAAAD////8AAAAAP//4AAAAAAAAAAAAAEAAAAAAAAAAAAAH////gAAAAA///gAAAAAAAAABxAAAAAAAAAAAAAAAAf///+AAAAAD//+DAAAAAAAAAeGAAAAAAAAAAAAAAAA////wAAAAAf//4MAAAAAAAAP4cAAAAAAAAAAAAAAAD////AAAAAB///DgAAAAAAAB/5wAAAQAAAAAAAAAAAD///8AAAAAH//weAAAAAAAAP//AAACAAAAAAAAAAAAD///gAAAAAP/+A4AAAAAAAB//+AAAAAAAAAAAAAAAAP//+AAAAAA//4HAAAAAAAA///8AEAAAAAAAAAAAAAA///4AAAAAB//wcAAAAAAAP///4AAAAAAAAAAAAAAAD///AAAAAAH/+BwAAAAAAA////wAAAAAAAAAAAAAAAP//gAAAAAAf/wCAAAAAAAD////gAAAAAAAAAAAAAAA//8AAAAAAB//AAAAAAAAAP///+AAAAAAAAAAAAAAAD//gAAAAAAD/4AAAAAAAAA////4AAAAAAAAAAAAAAAf/+AAAAAAAH/gAAAAAAAAB////gAAAAAAAAAAAAAAB//wAAAAAAAf8AAAAAAAAAH///+AAAAAAAAAAAAAAAH//AAAAAAAA/gAAAAAAAAAfwP/4AAAAAAAAAAAAAAAf/wAAAAAAAD4AAAAAAAAAB+Af/AAAAAAAAAAAAAAAB//AAAAAAAAAAAAAAAAAAAAAAf4AAQAAAAAAAAAAAAH/gAAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAAAAAA/+AAAAAAAAAAAAAAAAAAAAAABoAADgAAAAAAAAAAAD/4AAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAAAAAFAADgAAAAAAAAAAAB/gAAAAAAAAAAAAAAAAAAAAAAAMAAIAAAAAAAAAAAAH+AAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAHwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='.split(',');
+const MC2=+MASK2[0],MR2=+MASK2[1],MS2=+MASK2[2],MB2=atob(MASK2[4]);
+const bit2=i=>(MB2.charCodeAt(i>>3)>>(7-(i&7)))&1;
 const LAT0=75,LAT1=-58,CEN=150;
 const proj=(lon,lat)=>[(((lon-(CEN-180))%360+360)%360)/360*1000,(LAT0-lat)/(LAT0-LAT1)*MH];
 const SEOUL=proj(126.98,37.57);
@@ -1286,8 +1290,8 @@ function build(){
   const s=port?Math.max(W*2.7/1000,AH*0.9/MH):Math.min(W*0.96/1000,AH*1.02/MH);
   const ox=port?W*0.42-SEOUL[0]*s:(W-1000*s)/2,oy=port?top+AH*0.38-SEOUL[1]*s:top+(AH-MH*s)/2;
   const P=q=>[ox+q[0]*s,oy+q[1]*s];
-  let dots='';const dr=Math.max(1.1,MS*s*0.2);
-  for(let r=0;r<MR;r++)for(let c=0;c<MC;c++)if(bit(r*MC+c)){const x=ox+(c+.5)*MS*s,y=oy+(r+.5)*MS*s;if(x>-4&&x<W+4)dots+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${dr.toFixed(2)}"/>`}
+  let dots='';const fine=port,gC=fine?MC2:MC,gR=fine?MR2:MR,gS=fine?MS2:MS,gb=fine?bit2:bit;const dr=fine?Math.max(.9,gS*s*0.24):Math.max(1.1,MS*s*0.2);
+  for(let r=0;r<gR;r++)for(let c=0;c<gC;c++)if(gb(r*gC+c)){const x=ox+(c+.5)*gS*s,y=oy+(r+.5)*gS*s;if(x>-4&&x<W+4)dots+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${dr.toFixed(2)}"/>`}
   const S=P(SEOUL);let arcs='',pins='';
   dests.forEach((d,i)=>{const D=P(d.p),mx=(S[0]+D[0])/2,dist=Math.hypot(D[0]-S[0],D[1]-S[1]),my=Math.min(S[1],D[1])-dist*0.32;
     const path=`M${S[0].toFixed(1)} ${S[1].toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${D[0].toFixed(1)} ${D[1].toFixed(1)}`;
@@ -1298,7 +1302,7 @@ function build(){
     pins+=`<g class="pin" data-ph="${d.ph}" style="transition-delay:${(0.9+i%3*0.35).toFixed(2)}s">${lead}<circle cx="${D[0]}" cy="${D[1]}" r="3.2" class="pd"/><rect x="${lx-cw/2}" y="${ly}" width="${cw}" height="${ch}" rx="4" class="pc"/>${icon}<text x="${tx0}" y="${ty0}" text-anchor="${anc}" class="fl">${d.n[0].toUpperCase()}</text>${d.ph===3?`<text x="${tx0}" y="${ty0+15}" text-anchor="${anc}" class="fs">AHEAD</text>`:''}</g>`;});
   const seoul=`<g class="seoul"><circle cx="${S[0]}" cy="${S[1]}" r="6" class="sr r1"/><circle cx="${S[0]}" cy="${S[1]}" r="6" class="sr r2"/><circle cx="${S[0]}" cy="${S[1]}" r="6" class="sr r3"/><circle cx="${S[0]}" cy="${S[1]}" r="5" class="sc"/><text x="${S[0]-12}" y="${S[1]+4}" text-anchor="end" class="fl">KOREA</text></g>`;
   flow.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  flow.innerHTML=`<g id="cam"><g class="dots">${dots}</g>${arcs}${pins}${seoul}</g>`;
+  flow.innerHTML=`<g id="cam"><g class="mapdots">${dots}</g>${arcs}${pins}${seoul}</g>`;
   const sc=scene;scene=-3;apply(sc<0&&reduce?4:sc);
   renderStats();
 }
