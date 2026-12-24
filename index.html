@@ -769,8 +769,8 @@ header .lang button{font-size:10.5px;min-width:0;min-height:0;padding:2px 0;line
 header .lang button[aria-pressed=true]{text-underline-offset:3px}
 @media(max-width:960px){header,header.solid{grid-template-columns:auto 1fr auto;grid-template-areas:"l . m";padding:10px max(4vw,16px)!important}}
 
-/* DHM TRACKING TEST D2 — remove data-dhm="d2" on <html> to return to B2 (DHM .06em) */
-:root[data-dhm=d2] .tlg b{letter-spacing:.14em}:root[data-dhm=d2] .tlg i{margin:0 .46em 0 .38em}
+/* DHM tracking: .08em (2026-12-24) */
+:root[data-dhm=d2] .tlg b{letter-spacing:.08em}:root[data-dhm=d2] .tlg i{margin:0 .46em 0 .32em}
 
 /* WORKS LIGHTER TEST W2 — remove data-works="w2" on <html> to return to WORKS 400 */
 :root[data-works=w2] .tlg em{font-weight:300;color:#6DC290}
@@ -864,7 +864,7 @@ header,header.solid{padding-top:17px!important;padding-bottom:10px!important}@me
 /* LOGO C1 TEST — WORKS 80% of DHM, baseline-aligned, tighter gap. Remove data-wsize="c1" on <html> to undo */
 :root[data-wsize=c1] .tlg{align-items:baseline}
 :root[data-wsize=c1] .tlg em{font-size:.8em}
-:root[data-wsize=c1][data-dhm=d2] .tlg i{margin:0 .25em 0 .14em;height:.72em;align-self:baseline}
+:root[data-wsize=c1][data-dhm=d2] .tlg i{margin:0 .25em 0 .08em;height:.72em;align-self:baseline}
 :root[data-wsize=c1] header .lang{transform:translateY(-19px)}
 /* PC header: E1 → English menu on the left; menu button hidden on PC (same links) */
 @media(min-width:961px){
@@ -993,7 +993,7 @@ body.iqlock{overflow:hidden}
 </section>
 
 <section class="plate" id="p-vision-photo" aria-label="Vision">
-  <img src="img/hero.jpg?v=20261224j" width="1600" height="900" alt="콘크리트 블록 위에 놓인 화장품 병과 냄비, 리넨 천 정물 사진 / Still life of cosmetic bottles, a saucepan and linen on concrete blocks" loading="lazy">
+  <img src="img/hero.jpg?v=20261224k" width="1600" height="900" alt="콘크리트 블록 위에 놓인 화장품 병과 냄비, 리넨 천 정물 사진 / Still life of cosmetic bottles, a saucepan and linen on concrete blocks" loading="lazy">
   <div class="txt">
     <p class="cap">Our Vision</p>
     <h2><span class="en">From proven connections to growth we share.</span><span class="ko">성과로 검증된 연결에서,<br>함께 성장하는 구조로.</span></h2>
@@ -1091,7 +1091,7 @@ body.iqlock{overflow:hidden}
   <span class="fmark" aria-label="DHMWORKS"><svg class="lg w" viewBox="40 40 822 70" aria-hidden="true"><use href="#dhm-logo"/></svg><span class="tlg w" aria-hidden="true"><b>DHM</b><i></i><em>WORKS</em></span></span>
   <p class="ftag"><span class="en">Beyond connection. We build growth that lasts.</span><span class="ko">연결을 넘어, 함께 성장하는 구조를 만듭니다.</span></p>
     <div class="legal">
-    <span>© 2026 DHMWORKS · <small class="ver">v2026.12.24-j</small></span>
+    <span>© 2026 DHMWORKS · <small class="ver">v2026.12.24-k</small></span>
     <span>contact.dhmworks@gmail.com</span>
     <a href="#hd"><span class="en">Back to top</span><span class="ko">맨 위로</span></a>
   </div>
@@ -1128,7 +1128,7 @@ const tiles=[
   ["Content Support",T("Content support","콘텐츠 지원"),T("We provide product information, samples and brand guidelines, and design the content plan together.","제품 정보와 샘플, 브랜드 가이드를 제공하고 콘텐츠 기획을 함께 설계합니다.")],
   ["Sustainable Income",T("Sustainable income","지속 가능한 수익"),T("Building on campaign results, we connect the next brands and campaigns in succession.","캠페인 성과를 바탕으로 다음 브랜드와 캠페인을 연속적으로 연결합니다.")]
 ];
-(document.getElementById('grid')||{}).innerHTML=tiles.map((t,i)=>`<div class="tile"><div class="art"><img src="img/${['t-shelf','t-phone','t-content','t-global'][i]}.jpg?v=20261224j" alt="${['선반 위 제품 정물 / Products on a shelf','휴대폰으로 보는 콘텐츠 / Content on a phone','콘텐츠 제작 정물 / Content still life','해외 이동을 상징하는 정물 / Still life suggesting travel abroad'][i]}" loading="lazy"></div><h3 class="cap">${t[0]}</h3><p class="k">${t[1]}</p><p>${t[2]}</p></div>`).join('');
+(document.getElementById('grid')||{}).innerHTML=tiles.map((t,i)=>`<div class="tile"><div class="art"><img src="img/${['t-shelf','t-phone','t-content','t-global'][i]}.jpg?v=20261224k" alt="${['선반 위 제품 정물 / Products on a shelf','휴대폰으로 보는 콘텐츠 / Content on a phone','콘텐츠 제작 정물 / Content still life','해외 이동을 상징하는 정물 / Still life suggesting travel abroad'][i]}" loading="lazy"></div><h3 class="cap">${t[0]}</h3><p class="k">${t[1]}</p><p>${t[2]}</p></div>`).join('');
 
 /* performance */
 const stats=[
@@ -1167,7 +1167,7 @@ const cases=[
    a:T("Expanded sales of the fragrance products through social media.","소셜 미디어를 통해 향수 제품의 판매를 확대했습니다."),
    r:T("A luxury brand reaching customers through social content.","럭셔리 브랜드가 소셜 콘텐츠로 고객과 만나는 경로를 열었습니다."),k:[]}
 ];
-(document.getElementById('cases')||{}).innerHTML=cases.map((c,i)=>`<article class="case rev"><div class="pic"><img src="img/${['c-capsule','c-can','c-perfume'][i]}.jpg?v=20261224j" alt="${['영양제 캡슐 정물 / Supplement capsules','음료 캔 정물 / Beverage cans','향수병 정물 / Perfume bottle'][i]}" loading="lazy"></div><div><div class="meta cap"><span>${c.f}</span>${c.y?`<span>${c.y}</span>`:''}</div><h3>${c.n}</h3><dl><dt>${T('Challenge','과제')}</dt><dd>${c.p}</dd><dt>${T('Approach','방법')}</dt><dd>${c.a}</dd><dt>${T('Result','결과')}</dt><dd>${c.r}</dd></dl>${c.k.length?`<div class="kpis">${c.k.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
+(document.getElementById('cases')||{}).innerHTML=cases.map((c,i)=>`<article class="case rev"><div class="pic"><img src="img/${['c-capsule','c-can','c-perfume'][i]}.jpg?v=20261224k" alt="${['영양제 캡슐 정물 / Supplement capsules','음료 캔 정물 / Beverage cans','향수병 정물 / Perfume bottle'][i]}" loading="lazy"></div><div><div class="meta cap"><span>${c.f}</span>${c.y?`<span>${c.y}</span>`:''}</div><h3>${c.n}</h3><dl><dt>${T('Challenge','과제')}</dt><dd>${c.p}</dd><dt>${T('Approach','방법')}</dt><dd>${c.a}</dd><dt>${T('Result','결과')}</dt><dd>${c.r}</dd></dl>${c.k.length?`<div class="kpis">${c.k.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
 const more=[
   [T("Korea Liz Pharma","한국리즈파마"),T("Established online sales channels for healthcare products and sold them.","헬스케어 제품의 온라인 판매 채널을 구축하고 판매했습니다."),"2025–2026"],
   [T("Ritzy Seoul","릿지서울"),T("Sold women's innerwear to customers in their 30s and 40s.","30–40대 고객을 대상으로 여성 이너웨어를 판매했습니다."),"Innerwear"],
