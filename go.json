@@ -1,5 +1,5 @@
 {
-  "sera":     { "use": "during", "during": "", "after": "", "ourshop": "" },
-  "haroro":   { "use": "during", "during": "", "after": "", "ourshop": "" },
-  "glasspot": { "use": "during", "during": "", "after": "", "ourshop": "" }
+  "sera":      { "use": "during", "during": "", "after": "", "ourshop": "" },
+  "haroro":    { "use": "after", "during": "", "after": "https://botemplus.com/shop_view?idx=2092", "ourshop": "" },
+  "glasspot":  { "use": "during", "during": "", "after": "", "ourshop": "" }
 }
